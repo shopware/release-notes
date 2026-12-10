@@ -16,7 +16,7 @@ items:
       - text: Changelog
         link: "https://www.shopware.com/en/changelog/"
       - text: Security audit report
-        link: "https://github.com/shopware/shopware/security/advisories?state=published"
+        link: "https://hub.shopware.com/security-advisories"
 ---
 
 # Shopware Release Policy
