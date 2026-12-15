@@ -2,10 +2,6 @@
 meta:
   orientation: descending
 items:
-  - text: Release notes
-    items:
-      - text: Overview
-        link: "/release-notes/"
   - generate: true
   - text: References
     items:
